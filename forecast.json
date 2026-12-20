@@ -1,102 +1,106 @@
 {
-  "generated_at": "2026-12-19T10:45:14Z",
+  "generated_at": "2026-12-20T10:48:49Z",
   "station": "251519 Skjern \u00c5, Vardevej",
   "station_lat": 55.9529,
   "station_lon": 8.5469,
   "last_observed": {
-    "date": "2026-12-18",
-    "level_m": 2.205
+    "date": "2026-12-19",
+    "level_m": 2.182
   },
   "recent_observed": [
     {
       "date": "2026-12-18",
       "level_m": 2.205
+    },
+    {
+      "date": "2026-12-19",
+      "level_m": 2.182
     }
   ],
   "days": [
     {
-      "date": "2026-12-19",
-      "predicted_level_m": 2.195,
-      "temp_max_c": 6.7,
-      "temp_min_c": 5.1,
-      "precip_mm": 2.4,
-      "precip_probability_max": 99,
-      "weather_code": 53,
-      "weather_desc": "Moderate drizzle",
-      "wind_speed_kmh": 24.5,
-      "wind_direction_deg": 127
-    },
-    {
       "date": "2026-12-20",
-      "predicted_level_m": 2.173,
-      "temp_max_c": 6.3,
-      "temp_min_c": 4.6,
-      "precip_mm": 1.2,
-      "precip_probability_max": 59,
+      "predicted_level_m": 2.162,
+      "temp_max_c": 7.2,
+      "temp_min_c": 5.8,
+      "precip_mm": 0.8,
+      "precip_probability_max": 89,
       "weather_code": 53,
       "weather_desc": "Moderate drizzle",
-      "wind_speed_kmh": 15.8,
+      "wind_speed_kmh": 16.2,
       "wind_direction_deg": 121
     },
     {
       "date": "2026-12-21",
-      "predicted_level_m": 2.136,
-      "temp_max_c": 6.4,
-      "temp_min_c": 3.9,
-      "precip_mm": 1.7,
-      "precip_probability_max": 24,
-      "weather_code": 61,
-      "weather_desc": "Slight rain",
-      "wind_speed_kmh": 18.7,
-      "wind_direction_deg": 161
+      "predicted_level_m": 2.119,
+      "temp_max_c": 6.0,
+      "temp_min_c": 4.7,
+      "precip_mm": 0.2,
+      "precip_probability_max": 27,
+      "weather_code": 51,
+      "weather_desc": "Light drizzle",
+      "wind_speed_kmh": 15.5,
+      "wind_direction_deg": 160
     },
     {
       "date": "2026-12-22",
-      "predicted_level_m": 2.108,
-      "temp_max_c": 6.0,
-      "temp_min_c": 4.2,
-      "precip_mm": 0.0,
-      "precip_probability_max": 24,
-      "weather_code": 3,
-      "weather_desc": "Overcast",
-      "wind_speed_kmh": 16.3,
-      "wind_direction_deg": 146
+      "predicted_level_m": 2.082,
+      "temp_max_c": 6.2,
+      "temp_min_c": 3.6,
+      "precip_mm": 0.5,
+      "precip_probability_max": 13,
+      "weather_code": 51,
+      "weather_desc": "Light drizzle",
+      "wind_speed_kmh": 15.1,
+      "wind_direction_deg": 138
     },
     {
       "date": "2026-12-23",
-      "predicted_level_m": 2.08,
-      "temp_max_c": 9.4,
-      "temp_min_c": 4.5,
-      "precip_mm": 4.0,
-      "precip_probability_max": 49,
-      "weather_code": 53,
-      "weather_desc": "Moderate drizzle",
-      "wind_speed_kmh": 35.2,
-      "wind_direction_deg": 206
+      "predicted_level_m": 2.065,
+      "temp_max_c": 7.8,
+      "temp_min_c": 4.4,
+      "precip_mm": 8.2,
+      "precip_probability_max": 65,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers",
+      "wind_speed_kmh": 24.7,
+      "wind_direction_deg": 198
     },
     {
       "date": "2026-12-24",
-      "predicted_level_m": 2.092,
-      "temp_max_c": 9.4,
-      "temp_min_c": 7.4,
-      "precip_mm": 5.9,
-      "precip_probability_max": 49,
-      "weather_code": 53,
-      "weather_desc": "Moderate drizzle",
-      "wind_speed_kmh": 38.7,
-      "wind_direction_deg": 274
+      "predicted_level_m": 2.098,
+      "temp_max_c": 8.1,
+      "temp_min_c": 4.1,
+      "precip_mm": 0.0,
+      "precip_probability_max": 67,
+      "weather_code": 3,
+      "weather_desc": "Overcast",
+      "wind_speed_kmh": 23.0,
+      "wind_direction_deg": 310
     },
     {
       "date": "2026-12-25",
-      "predicted_level_m": 2.114,
-      "temp_max_c": 10.6,
-      "temp_min_c": 7.4,
-      "precip_mm": 0.6,
-      "precip_probability_max": 4,
+      "predicted_level_m": 2.083,
+      "temp_max_c": 9.0,
+      "temp_min_c": 4.1,
+      "precip_mm": 0.4,
+      "precip_probability_max": 20,
       "weather_code": 51,
       "weather_desc": "Light drizzle",
-      "wind_speed_kmh": 28.1,
-      "wind_direction_deg": 250
+      "wind_speed_kmh": 20.7,
+      "wind_direction_deg": 174
+    },
+    {
+      "date": "2026-12-26",
+      "predicted_level_m": 2.072,
+      "temp_max_c": 9.6,
+      "temp_min_c": 6.8,
+      "precip_mm": 13.4,
+      "precip_probability_max": 64,
+      "weather_code": 80,
+      "weather_desc": "Slight rain showers",
+      "wind_speed_kmh": 29.1,
+      "wind_direction_deg": 248
     }
   ],
   "model_holdout_mae_cm": {
